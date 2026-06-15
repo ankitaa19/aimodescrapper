@@ -1,0 +1,22 @@
+{
+  "name": "college-ai-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Four-stage Google AI Mode scraper for Indian college contact data.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "preview-prompts": "node src/index.js --preview-prompts",
+    "check": "find src -name '*.js' -print0 | xargs -0 -n1 node --check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "dotenv": "^16.6.1",
+    "mongodb": "^6.20.0",
+    "playwright": "^1.57.0"
+  }
+}
